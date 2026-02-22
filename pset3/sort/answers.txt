@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: The runtime increases considerably with the number of elements and the best case senario takes far less time compared to worst case senario.
+
+sort2 uses: merge sort
+
+How do you know?: The runtime does not increase considerably with the number of elements and it also is nearly the same for best case and worst case senario.
+
+sort3 uses: selection sort
+
+How do you know?: The runtime does increase considerably with the number of elements but there is no considerable deference between the best and the worst case senario.
